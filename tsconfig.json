@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    /* 📁 STRUCTURE DES FICHIERS */
+    "rootDir": "./src",          // Les fichiers .ts se trouvent ici
+    "outDir": "./dist",          // Les fichiers compilés seront placés ici
+
+    /* 🎯 CIBLE ET MODULES */
+    "target": "ES6",             // Compatible avec Node.js récent
+    "module": "CommonJS",        // Utilisé pour Node.js
+    "moduleResolution": "node",  // Résolution des modules selon Node
+
+    /* 🧪 OPTIONS DE CONTRÔLE STRICT */
+    "strict": true,                     // Active toutes les vérifications strictes
+    "noImplicitAny": true,             // Interdit les variables sans type
+    "strictNullChecks": true,          // Null et undefined doivent être gérés
+    "noUnusedLocals": true,            // Erreur si une variable locale est inutilisée
+    "noUnusedParameters": true,        // Erreur si un paramètre est inutilisé
+    "noImplicitReturns": true,         // Vérifie les valeurs de retour des fonctions
+
+    /* 🔧 OUTILS DE DÉBOGAGE ET DOCUMENTATION */
+    "sourceMap": true,                 // Génère les fichiers .map pour le débogage
+    "declaration": true,               // Génère les fichiers .d.ts
+    "declarationMap": true,            // Lien entre .d.ts et .ts source
+
+    /* 💡 OPTIONS UTILES */
+    "esModuleInterop": true,           // Permet d'importer les modules CommonJS
+    "forceConsistentCasingInFileNames": true, // Respecte la casse
+    "skipLibCheck": true               // Ignore la vérification des types dans node_modules
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
